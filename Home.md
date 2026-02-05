@@ -11,7 +11,7 @@ Daily News Digest 是一套完全运行在 GitHub 上的自动化新闻日报系
 **核心特点：**
 - 无需服务器 — 完全依赖 GitHub Actions + GitHub Pages
 - AI 驱动 — Claude 自动筛选相关新闻、去重、排序、生成摘要
-- 可审核 — 30 分钟人工审核窗口，支持编辑/删除/添加新闻
+- 可审核 -- 支持人工审核，批准即发送
 - 可视化管理 — React Admin UI 管理所有配置
 
 ---
